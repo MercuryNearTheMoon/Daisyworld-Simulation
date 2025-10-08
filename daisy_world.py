@@ -1,13 +1,6 @@
 from matplotlib import pyplot as plt
 import numpy as np
-
-BLACK_ALBEDO = .25
-WHITE_ALBEDO = .75
-DEATH_RATE = 0.3
-HEAT_ABSORP_FACT = 20.0
-SB_CONSTANT = 5.669E-8
-SOLAR_FLUX_CONSTANT = 917.0  
-UNCOVERED_ALBEDO = .5
+from constants import *
 
 Black_Area = [0.0001]
 White_Area = [0.0001]
